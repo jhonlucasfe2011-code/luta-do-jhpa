@@ -1707,7 +1707,7 @@ while rodando:
         r.midbottom = (OX + 190, CHAO)
         desenhar_meu_lutador(r, 1, pose_de_exibicao(), False, 2.0)
 
-        texto_centro("LUTA DO " + nome_jogador, fonte, (255, 255, 255), 55)
+        texto_centro("MUNDO DA LUTA", fonte, (255, 255, 255), 55)
         recorde = melhores[0][0] if melhores else 0
         texto_centro("RECORDE: " + str(recorde) + " vitorias seguidas", fonte_pequena,
                      (255, 230, 150), 98)
@@ -1849,7 +1849,7 @@ while rodando:
         texto_atual = dial_linhas[dial_i][1].replace("{nome}", nome_jogador)
         if dial_char < len(texto_atual):
             antes = int(dial_char)
-            dial_char += 0.7
+            dial_char += 0.9
             if int(dial_char) != antes and int(dial_char) % 3 == 0 and dial_t > 40:
                 tocar("voz", 0.6)
         for toque in novos_toques:
